@@ -17,7 +17,7 @@
 
 ## What it is
 
-With NRaas StoryProgression running, your town lives on its own: Sims date, marry, move, change jobs, have kids and pass away while you are busy elsewhere. **Sim Tracker** records all of it with the in-game date and time and shows it in its own panel, styled after the Sims 3 interface, which opens with a keyboard shortcut without leaving the game.
+Your town lives on its own: Sims date, marry, move, change jobs, have kids and pass away while you are busy elsewhere. **Sim Tracker** records all of it with the in-game date and time and shows it in its own panel, styled after the Sims 3 interface, which opens with a keyboard shortcut without leaving the game.
 
 ![Tracked Sims feed](docs/en/acompanhados.png)
 
@@ -97,7 +97,7 @@ Two parts, installed together:
 
 - The Sims 3, **Steam version 1.67** (the panel relies on features of that build; the EA App version is not supported yet).
 - An ASI loader for `SimTracker.asi`.
-- Recommended: NRaas StoryProgression, so your town has stories to tell.
+- Optional: NRaas StoryProgression. Sim Tracker works without it, picking up whatever changes in town (the game's own story progression and your active household); with StoryProgression the town simply moves more, so there is more to tell.
 
 ---
 

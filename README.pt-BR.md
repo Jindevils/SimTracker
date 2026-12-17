@@ -17,7 +17,7 @@
 
 ## Para que serve
 
-Com o StoryProgression (NRaas) ligado, a cidade vive sozinha: Sims namoram, casam, se mudam, mudam de emprego, têm filhos e morrem sem você ver. O **Sim Tracker** registra tudo isso com data e hora do jogo e organiza num painel próprio, no estilo da interface do The Sims 3, que abre por um atalho de teclado sem sair do jogo.
+A cidade vive sozinha: Sims namoram, casam, se mudam, mudam de emprego, têm filhos e morrem sem você ver. O **Sim Tracker** registra tudo isso com data e hora do jogo e organiza num painel próprio, no estilo da interface do The Sims 3, que abre por um atalho de teclado sem sair do jogo.
 
 ![Novidades dos Sims acompanhados](docs/acompanhados.png)
 
@@ -97,7 +97,7 @@ São duas partes, instaladas juntas:
 
 - The Sims 3 na versão **Steam 1.67** (o painel usa recursos específicos dessa versão; a versão da EA App ainda não é suportada).
 - Um carregador de ASI para o `SimTracker.asi`.
-- Recomendado: NRaas StoryProgression, para a cidade ter o que contar.
+- Opcional: NRaas StoryProgression. O Sim Tracker funciona sem ele e registra o que mudar na cidade (a progressão de história do próprio jogo e a sua família ativa); com o StoryProgression a cidade só se mexe mais, e há mais o que contar.
 
 ---
 
